@@ -1,0 +1,47 @@
+[
+  {
+    "book_id": 1,
+    "book_title": "Atomic Habits",
+    "member_id": 1,
+    "reviewer": "Rahul Sharma",
+    "rating": 5,
+    "review": "Very useful book for building good habits.",
+    "review_date": "2026-11-20"
+  },
+  {
+    "book_id": 2,
+    "book_title": "Rich Dad Poor Dad",
+    "member_id": 2,
+    "reviewer": "Priya Singh",
+    "rating": 4,
+    "review": "Helpful for understanding personal finance.",
+    "review_date": "2026-11-22"
+  },
+  {
+    "book_id": 3,
+    "book_title": "Five Point Someone",
+    "member_id": 3,
+    "reviewer": "Aman Kumar",
+    "rating": 4,
+    "review": "Interesting and enjoyable story.",
+    "review_date": "2026-11-25"
+  },
+  {
+    "book_id": 4,
+    "book_title": "Malgudi Days",
+    "member_id": 4,
+    "reviewer": "Neha Gupta",
+    "rating": 5,
+    "review": "Excellent collection of short stories.",
+    "review_date": "2026-11-26"
+  },
+  {
+    "book_id": 5,
+    "book_title": "Wings of Fire",
+    "member_id": 5,
+    "reviewer": "Rohit Verma",
+    "rating": 5,
+    "review": "Very inspiring and motivational book.",
+    "review_date": "2026-11-28"
+  }
+]
